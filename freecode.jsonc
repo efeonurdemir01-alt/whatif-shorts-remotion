@@ -1,0 +1,11 @@
+{
+  "template": {
+    "slug": "whatif-shorts-remotion",
+    "title": "What If Shorts Video Starter",
+    "description": "A vertical 9:16 Remotion starter for animated What If explainer videos with a sample stickman scene and MP4 rendering.",
+    "tags": ["Video", "Animation"]
+  },
+  "workspace": {
+    "runtime": "vm"
+  }
+}

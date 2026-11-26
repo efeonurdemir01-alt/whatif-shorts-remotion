@@ -1,0 +1,22 @@
+{
+  "name": "whatif-shorts-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A starter project for vertical What If animated Shorts.",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts WhatIfShort out/whatif-short.mp4",
+    "render:preview": "remotion render src/index.ts WhatIfShort out/whatif-preview.mp4 --scale=0.5"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.0",
+    "@remotion/renderer": "4.0.0",
+    "remotion": "4.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.0",
+    "typescript": "5.4.5"
+  }
+}
